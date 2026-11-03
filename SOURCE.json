@@ -1,5 +1,5 @@
 {
-  "version": "0.6.3",
+  "version": "0.7.0",
   "displayName": "韩叙视频剪辑 skill｜用 Codex 对话剪视频",
   "skillId": "hanxu-video-edit-skill",
   "format": "standalone skill; installed methods separate from editing workspaces",
@@ -21,46 +21,50 @@
   },
   "distribution": {
     "repository": "https://github.com/hanxu66/hanxu-video-edit-skill",
-    "release": "https://github.com/hanxu66/hanxu-video-edit-skill/releases/tag/v0.6.3",
-    "update_scope": "Same-revision native export/reopen verification guidance, container-only stream-copy repair and final-file identity binding. Production scripts, tests and default effects unchanged.",
+    "release": "https://github.com/hanxu66/hanxu-video-edit-skill/releases/tag/v0.7.0",
+    "update_scope": "Selected v69 landscape-to-portrait, presenter pacing, opaque covers and autonomous operation methods adapted for independent users; new read-only cover checker and synthetic tests. Existing default-look snapshot unchanged.",
     "candidate_status": "release",
-    "published_version": "0.6.3"
+    "published_version": "0.7.0"
   },
   "localFiles": {
     ".github/workflows/compatibility.yml": "7e8c2263e1d100283fa37ea9e335a36ac5d8789b1bfbd98287e214eaf580960a",
     ".gitignore": "4e95bf0d55b22a6083a453532101145acc62ea43a26a34a331961d562d455e88",
-    "INSTALL.md": "d6b0eef4223b9a0c4c2e3d6e2d065bf4783f3c447aa1ffde591821cc6717eba7",
-    "README.md": "41cb62455139b868f8fa3698b90ec36ebcd74cc78eeb31e7aebc4aed20ef9d68",
-    "SKILL.md": "466a80e4f26a2c1620e7905ffdbdd797c3ee8541e09fa1acb2524340660e042a",
-    "VERSION.txt": "c9f56eb9348cbc8345bdaea7ca24c9f960e1598af05472794760a2682ff07a8c",
+    "INSTALL.md": "e0d6adece78256af3aacceb4a6ba4536bc2321dbcca1acc749df60c518d1842e",
+    "README.md": "46e92fcd3ef8804d46c4b01e0eab6c37b22bb298b3566cafe3153970b736038e",
+    "SKILL.md": "63ed5130568d538f91a188d517419c22f20223c4881337b6e6cc19c97cd90999",
+    "VERSION.txt": "967d9afb101346667166f2e76e81910bc190488d7d41d50ca0072e9d92f00e32",
     "agents/openai.yaml": "81652d48105e11dea016a05f1415bc71cf010eae7047e07ffe05d781c2490ebe",
     "assets/default-look.json": "6ffa0451a848a9bed2524aba86de7a3e9a548ef96d7bac0ed085465758fa0e85",
     "docs/verification-0.4.1.json": "85393393b4d56af1d0f4a5f0e4abb02b6e30b9325ddc9d539f3bc33689097d79",
     "docs/verification-0.5.0.json": "4fa6c6edbaacb031ccbbf1ffc499c461a9d1c4587868eb501eacd88bbb733596",
     "docs/verification-0.6.0.json": "9a45eba7c017e1b4daebb7e1f2774a95adaf0aa9a7e7e34eee1a7f318b2c4275",
     "docs/verification.json": "e21bb8643b1401be9df08fbd7baee50cfd9d5bb8ea69cfed8da00440f28caf1f",
-    "docs/更新说明.md": "677db502137ac0d13e1536768faada75712802196d26a48efec596551668fc57",
-    "docs/验证范围.md": "814beaf4fa195e577e56203fa895fc596b383ddf562708753a7f31b3ae529375",
+    "docs/更新说明.md": "0ff6d465708373df3312af136151cdf2cfcddcff6c23cf3bd45603b5bfa9779a",
+    "docs/验证范围.md": "7f94b3d116f95c4527ec1fa282d04aea9173705472c6fe213d3efdc07e484fd4",
     "references/产品介绍视频.md": "f712f9aa5c11a2a29f1dedb426fe9c2384183e321023bf582e80f97954ea5f76",
-    "references/剪辑执行标准.md": "bf0f012a89d524a52760c5e16778afe319a83391bfe7ce3bd88ae58ca0a349e4",
+    "references/剪辑Agent.md": "a5af4dc7d1c384b01d7486922798948e5269e6c8bee01edf772b930fa884cfb1",
+    "references/剪辑执行标准.md": "5cb086c241fc008a037555e67b9ad82fab53e237e6d6caad74127f665978d6ab",
     "references/动画类型与分镜方法.md": "300ea8c80b75b8d8be3ea7459672b001ed46067b045a00480ce6dad5b52c0126",
-    "references/动画视频制作.md": "9ee857ca1a5cd93bf6f4e9c1f0a272b2948597a5305f88a67b9090e1da3afe94",
+    "references/动画视频制作.md": "3c06c617eb74342bdbbc5e398944d2a6a5b96295111e3467a428916510bd95c0",
     "references/双系统使用.md": "c170cf18cc08b81bc3d230caa4a6d8fc60c399aad2a7b53e47620bb538bf1cc3",
-    "references/口播剪辑.md": "66d9ebf9434b7eaad6348709e26d4b2a2dc5e3d22140027225a08a983e0a27dc",
+    "references/口播剪辑.md": "f0e079ba484a16606a3cae0fdc309b182957ac6dcc98744a9683821c5131f4d7",
     "references/字幕批量质检与执行记录.md": "6a780e0a02acf5b3de85b195c646ed539a151e8910bbe31506a4d813760a1359",
     "references/常见问题与局部返修.md": "73d65f9210fc9430a6524206704f50930383bae0be2a554b7f6f5d02ba5e25d4",
     "references/最终工程交付.md": "24bac18ed1e1baa0be7c3a41a951aadb5a84cb0bae729bb9a07c5f5de9ecc108",
-    "references/环境与工具.md": "16353a296882058b68f46fb1fe7e7308edd53dd1e3d7289f6523f2d86c41213b",
+    "references/横屏拍摄内容双版本剪辑.md": "834eb2f8241c2c45039de5f608774ba84b545ee6fdf0ab1b1784f0fc9efc07b5",
+    "references/环境与工具.md": "dc0fe022321835b50341acdc57eb4bab6236afeb9591d0503e493b4f505b949c",
     "references/用户配置与声音.md": "60dfdffc55fe1194ce3829ab88c69deb19c21abc111fb128f6af3c2eba524b6a",
     "references/直播切片剪辑.md": "e249caa5b44ee8ab06ad45f1fba7b15bf0743ef326f922b82b26103c9dfd21b0",
-    "references/脚本操作与数据格式.md": "e4031b504c0e1cc15481a3d92f54df6e1fe32392937730eee7b53ceecd497faf",
+    "references/脚本操作与数据格式.md": "dacea11fbb7a5ae03b9862434efb2811406e4ff2f45dd54db743203d9012459e",
+    "references/自主操作与成片防错.md": "8d00b1c546495fa20790eda099cb3a58f7ad1ed048dd816a0330c071c8d2259d",
     "references/访谈剪辑.md": "04d3b715f21160e748bc428615b82918ed3bc8cbc318dfdf774ddf2567ecec7b",
-    "references/路由与检查点.md": "7eee71b08d43cb72353493d87d210c5f52fbca100bc0074b7d8a7192776958e7",
+    "references/路由与检查点.md": "6daa23f9ccaa71ef7628c181ab68898c28236eb2fe0fa1be72441e862d672b14",
     "references/首次上手与依赖.md": "48d5ba0d2a969e526765f27f2671d2e96bba94c58a8b516438dd210fcadc8121",
     "references/默认效果与调整.md": "8ccee96a17c199f6be86895dfecc5639367940048babc28846923b45e57c3675",
     "scripts/check_media_integrity.py": "de2a76321e7cf8c47a48b6b4625f0e6645ea6156ad6205420bbe448436c8fb16",
     "scripts/check_subtitle_render.py": "cf05a720eb4f5d614ed753f392c21c4f8a93fc7b3143271c391588a1b49068c3",
     "scripts/check_subtitle_width.py": "8f38353506071441c7c26fd8310a80b5d6206a9fa88e5d96ee9f456060f36a9f",
+    "scripts/check_video_cover.py": "85272a506fe063e7d38859f439f4cfc5d51f175892ab89255e75ccd942f19e33",
     "scripts/check_video_export.py": "2349597a05012fba732f483e5bd690d71c5bcac51f1c670a8558cef8b248edba",
     "scripts/delivery.py": "471a3062a2b3e09c3131ed92909fcc86ebe1da3d3ce063eb45d8d0b7f2025b1a",
     "scripts/doctor.py": "0bf3e5e66041f08b5e064348074004c5b4d60a98a1c1f2cd06e2fdc57a63c5f9",
@@ -71,18 +75,19 @@
     "scripts/session.py": "e80f2012ebef50d96e8d3b025d506af8385011cf19f5b880c87b95f5f746d2cb",
     "scripts/setup_local_dependencies.py": "32ec8c5bf3b469d1ae41a730462a4d23b83700ee6226f2ebf9b0831e467aff70",
     "tests/test_compatibility.py": "07b338dcbb6b4d786c365459c590530d507b9b4813839bf402257afa600da1c9",
+    "tests/test_delivery_revisions.py": "6fa7811a6902b50dbc2d2a696fc99c61a8aa01a4201cac9095a38086b3ebe256",
     "tests/test_feedback_regressions.py": "3182275482387fa5baf8748f82ca4a0667a981a1ea2c650a455df5b23dec6136",
     "tests/test_subtitle_width.py": "aa79a996802b3a93a059564bedffadac201c292b398646f13a790f457696559b",
-    "tests/test_video_editing_qa.py": "c532ae779704b0b8697abe0050ca55c5a7a269a9ed1ad8b8b71ec4942d655ef0",
-    "references/剪辑Agent.md": "ddb1f0245ab07c1da4e9b37cd0d3c1c86a48277ee27b82740c094d4f39b2e551",
-    "tests/test_delivery_revisions.py": "6fa7811a6902b50dbc2d2a696fc99c61a8aa01a4201cac9095a38086b3ebe256"
+    "tests/test_video_cover.py": "22b42e00c9a9e0ec7bc3e1639f6284ab39edc67d5ace33343eabf8e7c090e8c2",
+    "tests/test_video_editing_qa.py": "c532ae779704b0b8697abe0050ca55c5a7a269a9ed1ad8b8b71ec4942d655ef0"
   },
   "sourceContentHashesRole": "Historical method-import provenance; localFiles below identifies the current repository files.",
   "reusableToolImports": {
     "check_subtitle_width.py": "a1fc888d0d4089405eb9a090a0a1d1728b76a2f8a7f82b7943457b72c79c2459",
     "check_subtitle_render.py": "d8c538cf4c32ebf431565de45ee01645f87556037f106809c2ff3f23c46f70be",
     "manage_video_editing_run.py": "dc1b6602df31eb25f7b694e2bd2ffce146c9877b8142af55dace93d56a6bdf9a",
-    "check_video_export.py": "72ece89f6466de6ada28015b6abc29a3f5dfedb801df56c2a26a04ac0a0255c2"
+    "check_video_export.py": "72ece89f6466de6ada28015b6abc29a3f5dfedb801df56c2a26a04ac0a0255c2",
+    "check_video_cover.py": "85272a506fe063e7d38859f439f4cfc5d51f175892ab89255e75ccd942f19e33"
   },
   "methodBaseline": {
     "repository": "https://github.com/hanxu66/hanxu-user-skills",
@@ -96,5 +101,18 @@
       "skills/hanxu-talking-head-edit/references/剪辑执行标准.md": "0c872ac7eb932ee697cbcca306315e9fc87495c0ca62a86f8e71fde4cba8a500"
     },
     "scope": "Selected current public method sections adapted to the standalone entry; not author media, private authorizations, automatic publishing or business state."
+  },
+  "methodUpdates": {
+    "repository": "https://github.com/hanxu66/hanxu-user-skills",
+    "commit": "7bd4724bf71f52063034272aa5a31d4761aa9f2c",
+    "collection_version": "2026-11-03-mini-v69",
+    "scope": "Selected generic layout, animation timing, opacity and recovery methods; standalone defaults, gain calibration, profile/onboarding and publication boundaries retained. No private media, case-only durations/titles or author authorizations.",
+    "publicFiles": {
+      "skills/hanxu-talking-head-edit/SKILL.md": "c25a996c0b028ff182942c405b886163a8af63177a178b955bd74e12e250c3fc",
+      "skills/hanxu-talking-head-edit/references/剪辑Agent.md": "8f28b3325d17efc2ea8d9bd6982009e8f6c0069f4dc6b8ebcfa8868e8c8ea9f5",
+      "skills/hanxu-talking-head-edit/references/横屏拍摄内容双版本剪辑.md": "e3b9e208c45ed75cc484318f5306bb52d562a9be2f5902817f9be47b3288d92d",
+      "skills/hanxu-talking-head-edit/references/动画视频制作.md": "ad3a37b464510bb8c25c9349d40ff065a4fb5a60ee8088a79b5415e76ec41115",
+      "skills/hanxu-talking-head-edit/references/剪辑执行标准.md": "67c385a253d974dc6e74cf5cc9c02ded1c0061adf73e63d12c49578368a33881"
+    }
   }
 }
