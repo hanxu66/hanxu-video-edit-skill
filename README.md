@@ -6,9 +6,9 @@
 
 给出小样时，Codex会主动说明本次能调整的项目，并举例告诉你怎么提修改。你可以说“瘦脸、瘦身少一点”“画面太白，调自然一点，其他不变”，也可以指出“30秒之后偏暗”。默认只改当前视频；明确说“以后都这样”才保存为长期偏好。
 
-当前版本：**0.7.1**，同一 skill 适配 **macOS 和原生 Windows**。根目录的 `SKILL.md` 就是技能入口。安装一次后，在自己的本地剪辑工作目录中使用，无需把下载目录建成指定的 Codex 项目，也不用寻找隐藏文件。
+当前版本：**0.7.2**，同一 skill 适配 **macOS 和原生 Windows**。根目录的 `SKILL.md` 就是技能入口。安装一次后，在自己的本地剪辑工作目录中使用，无需把下载目录建成指定的 Codex 项目，也不用寻找隐藏文件。
 
-本版同步横屏素材转竖屏的完整标准、真人与动画交替节奏、圆头像构图、封面不透明检查，以及弹窗/前台/输入等自主操作方法。保留现有默认效果、个人配置和同修订交付保护。方法归档与文件测试不代表所有机器已完成实剪，详见[验证范围](docs/验证范围.md)。
+本版补齐人物封面选帧：默认同时检查自然微笑、身体正对且端正、双手都放下或都抬起表达。横屏封面调用同一标准；竖屏主封面文字完整避开眼、鼻、嘴。会逐一查看候选及相邻帧，没有合适画面就继续找帧或说明缺口。保留现有横屏转竖屏、动画、默认效果、个人配置和同修订交付方法。文件检查不代替实际选帧效果或用户实剪验证，详见[验证范围](docs/验证范围.md)。
 
 本版聚焦 **Codex桌面版**。保留全部场景与默认设置，补齐首次连接、声音状态、素材完整性、字幕批量质检、包装清单、容量预算和最终交付防错。Claude Code、NewMax、WorkBuddy尚未完成本skill的完整适配，不能照搬本页流程声称已验证。
 
@@ -97,4 +97,4 @@ Windows可以直接给`D:\视频素材\原片.mp4`这样的实际路径，中文
 
 直接在原剪辑对话中给出时间点和修改要求。无法继续时，提供“当前步骤＋报错截图＋版本号”；无需先发原片、密码或整份私人日志。给你本技能的人也可以据此定位问题。
 
-[GitHub](https://github.com/hanxu66/hanxu-video-edit-skill) · [v0.7.1 源码](https://github.com/hanxu66/hanxu-video-edit-skill/tree/v0.7.1) · [双系统自动化检查](https://github.com/hanxu66/hanxu-video-edit-skill/actions/workflows/compatibility.yml)
+[GitHub](https://github.com/hanxu66/hanxu-video-edit-skill) · [v0.7.2 源码](https://github.com/hanxu66/hanxu-video-edit-skill/tree/v0.7.2) · [双系统自动化检查](https://github.com/hanxu66/hanxu-video-edit-skill/actions/workflows/compatibility.yml)
